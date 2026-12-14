@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Simply Reflections Operations Manual</title>
+<meta name="description" content="Simply Reflections operations manual: every step from a new lead to a paid job, for Max, Noah and the technicians.">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<style>
+:root{--blue:#0a4b9e;--accent:#1e88e5;--tint:#e3f2fd;--ink:#172b4d;--muted:#5b6b84;--line:#c9d6e8;--bg:#f5f8fc;--card:#fff;--warn:#fff3cd;--warnink:#664d03}
+@media (prefers-color-scheme:dark){:root{--ink:#e8eef8;--muted:#9fb0c9;--line:#2c3e5a;--bg:#0f1826;--card:#17233a;--tint:#16263d;--warn:#3a3014;--warnink:#f3dd9a;--accent:#64b5f6}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.55}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:var(--blue)}
+@media (prefers-color-scheme:dark){a{color:#7db7ff}}
+.bar{position:sticky;top:0;z-index:20;background:var(--blue);color:#fff;display:flex;align-items:center;gap:12px;padding:8px 14px;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.bar img{width:40px;height:40px;border-radius:50%;border:2px solid rgba(255,255,255,.85);background:#060606;object-fit:cover}
+.bar .t{font-weight:700;letter-spacing:.04em;font-size:15px;line-height:1.1}
+.bar .t small{display:block;font-weight:400;font-size:11px;opacity:.85;letter-spacing:.02em}
+.sp{flex:1}
+.menu{position:relative}
+.menu summary{list-style:none;cursor:pointer;background:#fff;color:var(--blue);font-weight:700;border-radius:8px;padding:8px 14px;font-size:14px;user-select:none}
+.menu summary::-webkit-details-marker{display:none}
+.menu[open] summary{background:var(--tint)}
+.menu .pop{position:absolute;right:0;top:44px;width:min(340px,92vw);max-height:75vh;overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:8px}
+.menu .pop a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:15px}
+.menu .pop a:hover,.menu .pop a:focus{background:var(--tint)}
+.menu .pop a b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}
+.menu .pop .grp{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:10px 12px 2px}
+.wrap{max-width:860px;margin:0 auto;padding:18px 14px 80px}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 14px;margin-bottom:14px}
+.hero h1{margin:0 0 6px;font-size:26px;color:var(--blue)}
+@media (prefers-color-scheme:dark){.hero h1{color:#7db7ff}}
+.hero p{margin:0 0 10px;color:var(--muted)}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.tools button{font:inherit;font-size:14px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--tint);color:var(--ink);cursor:pointer}
+.tools input{flex:1;min-width:180px;font:inherit;font-size:14px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.flow a{text-decoration:none;font-size:13px;padding:6px 10px;border-radius:999px;background:var(--tint);color:var(--ink);border:1px solid var(--line)}
+.flow a b{color:var(--blue);margin-right:4px}
+@media (prefers-color-scheme:dark){.flow a b{color:#7db7ff}}
+details.sec{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:10px 0;overflow:hidden}
+details.sec>summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:700;font-size:17px;display:flex;align-items:center;gap:12px;color:var(--blue)}
+@media (prefers-color-scheme:dark){details.sec>summary{color:#7db7ff}}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
+details.sec>summary .who{margin-left:auto;font-size:12px;font-weight:600;color:var(--muted);background:var(--tint);padding:3px 9px;border-radius:999px;white-space:nowrap}
+details.sec>summary::after{content:"+";font-size:22px;font-weight:400;color:var(--muted);margin-left:8px}
+details.sec[open]>summary::after{content:"\2013"}
+details.sec[open]>summary{border-bottom:1px solid var(--line)}
+.body{padding:6px 18px 16px}
+.body h3{font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:18px 0 4px}
+.body ol,.body ul{padding-left:22px;margin:6px 0}
+.body li{margin:6px 0}
+.body table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14.5px}
+.body th,.body td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.body th{background:var(--tint)}
+.callout{background:var(--tint);border-left:4px solid var(--blue);border-radius:6px;padding:10px 14px;margin:12px 0;font-size:15px}
+.callout.warn{background:var(--warn);color:var(--warnink);border-left-color:#e0a800}
+code{background:var(--tint);padding:1px 6px;border-radius:5px;font-size:.92em}
+.todo li{list-style:square}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
+.hide{display:none!important}
+@media print{.bar,.tools,.flow{display:none}details.sec>summary::after{display:none}details.sec{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <img src="assets/img/simply-reflections.jpg" alt="Simply Reflections logo" width="40" height="40">
+  <div class="t">SIMPLY REFLECTIONS<small>Operations manual</small></div>
+  <div class="sp"></div>
+  <details class="menu" id="menu">
+    <summary>Menu &#9662;</summary>
+    <div class="pop" id="pop"></div>
+  </details>
+</div>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>How every job runs, from new lead to paid</h1>
+    <p>For Max, Noah and the technicians. Tap a step to open it, or use the Menu at the top to jump anywhere.</p>
+    <div class="flow" id="flow"></div>
+    <div class="tools">
+      <input type="search" id="q" placeholder="Search the manual (check, deposit, reminder...)" aria-label="Search the manual">
+      <button type="button" id="openall">Open all</button>
+      <button type="button" id="closeall">Close all</button>
+    </div>
+  </div>
+
+  <details class="sec" id="who" data-grp="Start here" data-title="Who does what">
+    <summary><span class="n">i</span>Who does what</summary>
+    <div class="body">
+      <table>
+        <tr><th>Person</th><th>Owns</th><th>Never does</th></tr>
+        <tr><td><b>Max Martin</b> (owner)</td><td>Talks to customers, gives estimates, confirms every booking, assigns every technician, approves the final invoice, handles complaints</td><td>Leaves a booked job without a technician</td></tr>
+        <tr><td><b>Noah</b> (assistant, Mon to Fri, about 8 AM to 4 PM Arizona time)</td><td>Enters leads in the CRM, sends final invoices, sends review links, chases overdue invoices, tags each finished job "job completed"</td><td>Assigns technicians, voids invoices</td></tr>
+        <tr><td><b>Technicians</b> (subcontractors)</td><td>Do the job, then submit the completion form with a text-code check</td><td>See other technicians' jobs, talk price or payment with customers</td></tr>
+        <tr><td><b>Bryan</b></td><td>Builds and maintains the systems; the only other person who can void an invoice</td><td>Contacts customers directly</td></tr>
+        <tr><td><b>Alli</b> (CRM assistant)</td><td>Audits the calendar, reminds Max, updates tags and notes</td><td>Replies to customers, assigns technicians, voids invoices</td></tr>
+      </table>
+      <p>Technicians are 1099 subcontractors, so Max directs the result of the job and not how they work.</p>
+    </div>
+  </details>
+
+  <details class="sec" id="s1" data-grp="The job, step by step" data-title="1. New lead" data-n="1">
+    <summary><span class="n">1</span>New lead<span class="who">Max and Noah</span></summary>
+    <div class="body">
+      <ol>
+        <li>Leads arrive from Thumbtack (separate Arizona and California campaigns), Yelp, calls, texts and referrals. Noah enters every lead in the CRM the same day, tagged <code>az</code> or <code>ca</code> and with the customer's zip code tag.</li>
+        <li>Tag the service the customer asked for: window cleaning, trash can cleaning, solar panel cleaning, power washing, gutters, bird guards.</li>
+        <li>Max replies to the customer himself. Nobody else answers a customer on the business line, <b>(623) 320-1200</b>.</li>
+        <li>Pipeline stages, in order: New Lead, Contacted (No Answer), In Communication, Estimate, Booked Job. A lead with an invoice is never "new", and a paid invoice means closed and won.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="sec" id="s2" data-grp="The job, step by step" data-title="2. Estimate and booking" data-n="2">
+    <summary><span class="n">2</span>Estimate and booking<span class="who">Max</span></summary>
+    <div class="body">
+      <ol>
+        <li>Max gives the estimate. Estimate stages: created, sent, no response after 3 days.</li>
+        <li>When the customer says yes, Max books the appointment on the calendar for the customer's state (Arizona or California), at the customer's local time.</li>
+        <li>Title every appointment: <code>First Last / house number and street / the work</code>, main service first, separated by <code>/</code>. Example: <code>John Doe / 1313 Jackson St / Windows in&amp;out/Powerwash</code>. If in or out is not stated, it means in&amp;out.</li>
+        <li>Put the agreed price and every job detail in the appointment notes and also in the customer's contact notes: screens, tracks, gate codes, any upsell or deposit.</li>
+        <li>If a deposit is taken, the invoice must say so. For an older deposit invoice that does not, add a <b>contact note</b>: "Deposit invoice #[number] for $[amount] for this job was paid and needs to be subtracted from total due."</li>
+        <li>The customer gets the automatic booking confirmation text and email.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="sec" id="s3" data-grp="The job, step by step" data-title="3. Assign the technician and reminders" data-n="3">
+    <summary><span class="n">3</span>Assign the technician and reminders<span class="who">Max only</span></summary>
+    <div class="body">
+      <ol>
+        <li>Only Max assigns a technician. Nothing in the system does it for him, and Alli never does.</li>
+        <li>Whenever an appointment is booked, rescheduled or cancelled, Max gets a text asking him to confirm the technician. He gets the same text again at 72 hours or less before the appointment.</li>
+        <li>Max assigns by adding the technician's name tag to the customer's contact. A note naming the technician is then added to the contact automatically.</li>
+        <li>A job can have more than one technician.</li>
+        <li>Technician roster: Chris Mcintyre, Zane Corey and Kevin F in Arizona (tag <code>technician az</code>); Michael Anthony in California (tag <code>technician ca</code>).</li>
+        <li>Technicians are limited users. They see only the contacts assigned to them, with contact details and the current invoice, from 24 hours before the job until 24 hours after it is finished. They can still see which technician did a past job. They never see the full calendar.</li>
+        <li><b>Technicians receive all job information by SMS.</b> Once Max assigns a job, the technician is texted the customer name, address, date and time, services, price, and the job notes (screens, tracks, gate codes, upsells, deposit). Any change or cancellation is texted the same way, and they text Max back with questions.</li>
+      </ol>
+      <h3>Reminders and checks</h3>
+      <ul>
+        <li>Customers get reminder texts before the appointment. Recurring clients get them at 4 weeks, 2 weeks, 4 days and 1 day (a 7-day reminder goes only to bi-weekly clients).</li>
+        <li>Every night at about 8 PM and every morning at about 6 AM Arizona time, an automatic audit checks the next day's and the current day's jobs for a technician, job notes and tags. It texts only Max when something is missing and never texts technicians.</li>
+        <li>Appointment titles are checked every 6 hours, and that day's appointments are corrected.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="sec" id="s4" data-grp="The job, step by step" data-title="4. The day of the job" data-n="4">
+    <summary><span class="n">4</span>The day of the job<span class="who">Technician</span></summary>
+    <div class="body">
+      <ol>
+        <li>Read the job text before you leave: services, price, screens, tracks, access and anything the customer asked for.</li>
+        <li>Do exactly the services booked. Anything the customer adds on the spot (an upsell) or any last-minute discount must be written down with the reason and the amount, because it goes on the final invoice.</li>
+        <li>Do not collect a deposit or quote new prices without Max. Text Max about anything unusual (access problems, a customer who wants more work) before you leave. Report any damage to Max immediately, by text, so he can deal with it himself.</li>
+        <li>If the customer pays on site, note how: card, cash or check, Zelle or Venmo, or other.</li>
+      </ol>
+      <div class="callout warn"><b>If you are handed a check:</b> write down the check number and confirm it is made out to <b>Simply Reflections</b>. Put both in the completion form notes, text them to Max, and hand the check to Max the same day.</div>
+    </div>
+  </details>
+
+  <details class="sec" id="s5" data-grp="The job, step by step" data-title="5. Job completion form" data-n="5">
+    <summary><span class="n">5</span>Job completion form<span class="who">Technician, same day</span></summary>
+    <div class="body">
+      <p>Open <a href="/jobcompletionform">simplyreflections.co/jobcompletionform</a> on your phone as soon as the job is done. The homeowner does not sign.</p>
+      <h3>What the form asks</h3>
+      <ul>
+        <li>The technician or technicians, the customer name, the address and the job date</li>
+        <li>The services completed</li>
+        <li>The final price for the visit</li>
+        <li>Any upsell (what and how much), any last-second discount (why and how much), and any deposit already paid (invoice number and amount)</li>
+        <li>How the customer paid, or "No, send the invoice"; for a check, the check number and who it is made out to</li>
+        <li>Notes for Max, and who is submitting</li>
+      </ul>
+      <h3>Confirm with a code</h3>
+      <p>The system texts a 4-digit code to the submitting technician's own cell. Enter it to finish. The code expires in 10 minutes and allows 3 tries.</p>
+      <h3>What happens next</h3>
+      <ol>
+        <li>The customer gets the "job completed" tag</li>
+        <li>A job completion report note is added to the customer's contact</li>
+        <li>Noah gets a task to send the final invoice</li>
+        <li>Max is texted the results</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="sec" id="s6" data-grp="The job, step by step" data-title="6. Final invoice" data-n="6">
+    <summary><span class="n">6</span>Final invoice<span class="who">Noah or Max</span></summary>
+    <div class="body">
+      <ol>
+        <li>Customers may pay before the job is done, especially deposits. Record any early payment on the invoice and note it in the contact notes. The final invoice for the balance goes out only after the completion form is in.</li>
+        <li>Noah builds the invoice from the completion report: services, final price, upsell, discount and any deposit. The invoice notes must name every deposit, upsell and last-second discount.</li>
+        <li>An invoice made from a booked estimate stays queued until Max adds the tag <code>send invoice</code>. Max or Noah then sends it, and both get a notification.</li>
+        <li>A customer never receives the same invoice more than 3 times. After the third send, tell Max.</li>
+        <li>Never mass-send old open invoices. Some are paid or duplicates, so flag them to Max instead.</li>
+        <li>Only Max or Bryan can void an invoice. If one looks wrong, flag it and wait.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="sec" id="s7" data-grp="The job, step by step" data-title="7. Payment" data-n="7">
+    <summary><span class="n">7</span>Payment<span class="who">Noah</span></summary>
+    <div class="body">
+      <ol>
+        <li><b>Card:</b> the customer pays through the invoice link.</li>
+        <li><b>Check, cash, Zelle, Venmo or bank transfer:</b> record the payment on the invoice. Pick the real method (check, cash, bank transfer) or "Other" for Zelle and Venmo, enter the amount and the date it arrived, and put "Paid by Zelle" or the check number in the note. For a check, the invoice note and the contact note must both list the check number and that it was made out to Simply Reflections, using what the technician reported.</li>
+        <li>An invoice that is already paid cannot be re-sent. Send the customer a paid confirmation from Max by text and email, with the invoice number, the services, the amount, how they paid and a $0 balance.</li>
+        <li>Unpaid after the due date: Noah follows up using the overdue reminders.</li>
+      </ol>
+      <div class="callout"><b>Brian Pureti (Apple stores):</b> he always pays by ACH on his own schedule. Never message him about late invoices. Max handles him personally.</div>
+    </div>
+  </details>
+
+  <details class="sec" id="s8" data-grp="The job, step by step" data-title="8. After the invoice is paid" data-n="8">
+    <summary><span class="n">8</span>After the invoice is paid<span class="who">Noah, Alli, Max</span></summary>
+    <div class="body">
+      <ol>
+        <li>Tag the customer <code>paid-in-full</code>, or <code>deposit</code> if only a deposit has come in. Alli notifies Max.</li>
+        <li>Noah sends the Google review link. Alli texts Max about any review under 5 stars or any complaint.</li>
+        <li>Rate the client with the number only: <b>1</b> bad client, <b>2</b> good client, <b>3</b> great client.</li>
+        <li>Four times a day, Alli checks every finished job in iPOSpays that the card payment cleared and the batch payout went out, and records how the client paid.</li>
+        <li>Technician access closes 24 hours after the job. Any messages and notes from the technician about the job are saved to the customer's notes.</li>
+        <li>Record the payment in the books, matching it to the bank statement and the iPOSpays batch.</li>
+        <li>Recurring clients stay on the calendar for the next visit.</li>
+        <li>Noah's end-of-day check: every completed job today has the "job completed" tag, every invoice is out, and review links are sent.</li>
+        <li>Technician payout is handled between Max and the technician. It is settled in full on the invoice the technician's company sends to Max.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="sec" id="recurring" data-grp="Special cases" data-title="Recurring clients" data-n="R">
+    <summary><span class="n">R</span>Recurring clients<span class="who">Max</span></summary>
+    <div class="body">
+      <ul>
+        <li>Frequencies are bi-weekly, monthly, quarterly and every 6 months. Max sends the Service Agreement for e-signature, ticking the services, frequency and months himself.</li>
+        <li>The agreement runs one year, then month-to-month. Cancelling in the first year costs the discount received on completed visits plus 10% of the remaining first-year services. Customers who move within the service area can transfer it.</li>
+        <li>Rain guarantee: if spots appear within 7 days of rain, the customer contacts the office and we come back at no charge.</li>
+        <li>Services offered: exterior window cleaning, interior window cleaning, full service track cleaning, solar panel cleaning, gutter cleaning, power wash maintenance, trash can cleaning.</li>
+        <li><b>Jason Catanese</b> is a recurring client. Never add him to collections or contact him. Max handles him.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="sec" id="cancel" data-grp="Special cases" data-title="Cancellations and complaints" data-n="C">
+    <summary><span class="n">C</span>Cancellations and complaints<span class="who">Max</span></summary>
+    <div class="body">
+      <h3>Cancellations</h3>
+      <ul><li>Tag the customer cancelled and tell Max why. Void the invoice unless a deposit was paid, in which case Max keeps the deposit. Voiding is done only by Max or Bryan.</li></ul>
+      <h3>Complaints</h3>
+      <ul><li>A complaint or a review under 5 stars goes to Max by text and into his Needs Attention list. Nobody else replies to the customer.</li></ul>
+    </div>
+  </details>
+
+  <details class="sec" id="collections" data-grp="Special cases" data-title="Collections" data-n="$">
+    <summary><span class="n">$</span>Collections<span class="who">Max decides</span></summary>
+    <div class="body">
+      <ol>
+        <li>Max decides who goes to collections. Tag the customer <code>send to collections</code>.</li>
+        <li>Arizona customers get a signed demand letter delivered by On Demand Courier. If still unpaid 72 hours after delivery, they go to Freddie Diaz at AccountsReceivable.com.</li>
+        <li>Customers outside Arizona go straight to Freddie.</li>
+        <li>Add a note and a tag at every step, and keep the courier invoice in the customer's notes.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="sec" id="rules" data-grp="Always" data-title="Rules that always apply" data-n="!">
+    <summary><span class="n">!</span>Rules that always apply</summary>
+    <div class="body">
+      <ol>
+        <li>Customers only ever hear from Max, or from messages sent as Max.</li>
+        <li>Use the customer's own clock, picked by zip code first, then address, then area code.</li>
+        <li>Only Max assigns technicians, and only Max or Bryan voids invoices.</li>
+        <li>Customers may pay early, especially deposits. Record it right away, and send the final invoice for the balance only after the job is done.</li>
+        <li>Every invoice names its deposit, upsell and discount.</li>
+        <li>Every contact carries its zip code tag and the right state tag.</li>
+        <li>Technicians never see another technician's job or the full calendar.</li>
+        <li>When Max texts a question, the answer is complete and direct, in one reply.</li>
+        <li>Customers who complain or leave under 5 stars are routed to Max and nobody else.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="sec" id="open" data-grp="Always" data-title="Still to confirm with Max" data-n="?">
+    <summary><span class="n">?</span>Still to confirm with Max</summary>
+    <div class="body">
+      <ul class="todo">
+        <li>Technician conduct on site (arrival, no price changes without Max, texting Max about problems)</li>
+        <li>Damage and breakage: who pays (technicians report all damage to Max immediately and Max deals with it)</li>
+        <li>Estimate rules: how Max prices, and what needs a site visit first</li>
+        <li>Final reminder cadence for recurring clients</li>
+        <li>Review links: the Google link works; Max and Noah confirm it is set up correctly, and how many days after payment it is sent</li>
+        <li>Whether a customer who paid on site still receives an invoice from Noah</li>
+      </ul>
+    </div>
+  </details>
+
+  <footer>Simply Reflections &middot; simplyreflections.co &middot; (623) 320-1200 &middot; Internal manual, updated 12/13/26</footer>
+</div>
+
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll("details.sec"));
+  var pop=document.getElementById("pop"),flow=document.getElementById("flow"),last="";
+  secs.forEach(function(s){
+    var g=s.dataset.grp;
+    if(g!==last){var h=document.createElement("div");h.className="grp";h.textContent=g;pop.appendChild(h);last=g;}
+    var a=document.createElement("a");a.href="#"+s.id;
+    var b=document.createElement("b");b.textContent=s.dataset.n||"i";
+    a.appendChild(b);a.appendChild(document.createTextNode(s.dataset.title.replace(/^\d+\.\s*/,"")));
+    pop.appendChild(a);
+    if(/^s\d$/.test(s.id)){var f=document.createElement("a");f.href="#"+s.id;f.innerHTML="<b>"+s.dataset.n+"</b>"+s.dataset.title.replace(/^\d+\.\s*/,"");flow.appendChild(f);}
+  });
+  function openHash(){var id=location.hash.slice(1),el=id&&document.getElementById(id);if(el&&el.tagName==="DETAILS"){el.open=true;}document.getElementById("menu").open=false;}
+  window.addEventListener("hashchange",openHash);
+  document.body.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^='#']");if(a){var el=document.getElementById(a.getAttribute("href").slice(1));if(el&&el.tagName==="DETAILS"){el.open=true;}document.getElementById("menu").open=false;}});
+  document.getElementById("openall").onclick=function(){secs.forEach(function(s){s.open=true;});};
+  document.getElementById("closeall").onclick=function(){secs.forEach(function(s){s.open=false;});};
+  document.getElementById("q").addEventListener("input",function(){
+    var q=this.value.trim().toLowerCase();
+    secs.forEach(function(s){
+      if(!q){s.classList.remove("hide");return;}
+      var hit=s.textContent.toLowerCase().indexOf(q)>-1;
+      s.classList.toggle("hide",!hit);
+      if(hit)s.open=true;
+    });
+  });
+  if(location.hash)openHash();else document.getElementById("s1").open=true;
+})();
+</script>
+</body>
+</html>
