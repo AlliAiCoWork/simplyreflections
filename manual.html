@@ -96,9 +96,9 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
       <table>
         <tr><th>Person</th><th>Owns</th><th>Never does</th></tr>
         <tr><td><b>Max Martin</b> (owner)</td><td>Talks to customers, gives estimates, confirms every booking, assigns every technician, approves the final invoice, handles complaints</td><td>Leaves a booked job without a technician</td></tr>
-        <tr><td><b>Noah</b> (assistant, Mon to Fri, about 8 AM to 4 PM Arizona time)</td><td>Enters leads in the CRM, sends final invoices, sends review links, chases overdue invoices, tags each finished job "job completed"</td><td>Assigns technicians, voids invoices</td></tr>
+        <tr><td><b>Noah</b> (assistant, Mon to Fri, about 8 AM to 4 PM Arizona time)</td><td>Enters leads in the CRM, sends final invoices, sends review links, chases overdue invoices, tags each finished job "job completed", replies to customers when needed</td><td>Assigns technicians, voids invoices</td></tr>
         <tr><td><b>Technicians</b> (subcontractors)</td><td>Do the job, then submit the completion form with a text-code check</td><td>See other technicians' jobs, talk price or payment with customers</td></tr>
-        <tr><td><b>Bryan</b></td><td>Builds and maintains the systems; the only other person who can void an invoice</td><td>Contacts customers directly</td></tr>
+        <tr><td><b>Bryan</b></td><td>Builds and maintains the systems; the only other person who can void an invoice</td><td>Assigns technicians</td></tr>
         <tr><td><b>Alli</b> (CRM assistant)</td><td>Audits the calendar, reminds Max, updates tags and notes</td><td>Replies to customers, assigns technicians, voids invoices</td></tr>
       </table>
       <p>Technicians are 1099 subcontractors, so Max directs the result of the job and not how they work.</p>
@@ -111,7 +111,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
       <ol>
         <li>Leads arrive from Thumbtack (separate Arizona and California campaigns), Yelp, calls, texts and referrals. Noah enters every lead in the CRM the same day, tagged <code>az</code> or <code>ca</code> and with the customer's zip code tag.</li>
         <li>Tag the service the customer asked for: window cleaning, trash can cleaning, solar panel cleaning, power washing, gutters, bird guards.</li>
-        <li>Max replies to the customer himself. Nobody else answers a customer on the business line, <b>(623) 320-1200</b>.</li>
+        <li>Max replies to the customer himself. Noah and Bryan can also reply to a customer when needed. Every reply goes out as Max on the business line, <b>(623) 320-1200</b>.</li>
         <li>Pipeline stages, in order: New Lead, Contacted (No Answer), In Communication, Estimate, Booked Job. A lead with an invoice is never "new", and a paid invoice means closed and won.</li>
       </ol>
     </div>
@@ -253,7 +253,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
       <h3>Cancellations</h3>
       <ul><li>Tag the customer cancelled and tell Max why. Void the invoice unless a deposit was paid, in which case Max keeps the deposit. Voiding is done only by Max or Bryan.</li></ul>
       <h3>Complaints</h3>
-      <ul><li>A complaint or a review under 5 stars goes to Max by text and into his Needs Attention list. Nobody else replies to the customer.</li></ul>
+      <ul><li>A complaint or a review under 5 stars goes to Max by text and into his Needs Attention list. Max handles it. Noah or Bryan can reply to the customer when needed.</li></ul>
     </div>
   </details>
 
@@ -273,7 +273,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
     <summary><span class="n">!</span>Rules that always apply</summary>
     <div class="body">
       <ol>
-        <li>Customers only ever hear from Max, or from messages sent as Max.</li>
+        <li>Customers hear from Max. Noah and Bryan can also respond to customers when needed. Every message goes out as Max.</li>
         <li>Use the customer's own clock, picked by zip code first, then address, then area code.</li>
         <li>Only Max assigns technicians, and only Max or Bryan voids invoices.</li>
         <li>Customers may pay early, especially deposits. Record it right away, and send the final invoice for the balance only after the job is done.</li>
@@ -281,7 +281,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
         <li>Every contact carries its zip code tag and the right state tag.</li>
         <li>Technicians never see another technician's job or the full calendar.</li>
         <li>When Max texts a question, the answer is complete and direct, in one reply.</li>
-        <li>Customers who complain or leave under 5 stars are routed to Max and nobody else.</li>
+        <li>Customers who complain or leave under 5 stars are routed to Max first. Noah or Bryan can reply when needed.</li>
       </ol>
     </div>
   </details>
