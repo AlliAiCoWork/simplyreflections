@@ -174,6 +174,47 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
     </div>
   </details>
 
+  <details class="sec" id="techstatus" data-grp="The job, step by step" data-title="Technician status tracking (Alli)" data-n="4b">
+    <summary><span class="n">4b</span>Technician status tracking<span class="who">Alli, automatic</span></summary>
+    <div class="body">
+      <p>Alli texts the technician from the business line and tracks every job in the <b>Technician Status</b> pipeline, so Max always knows where a technician is and the customer is told when the schedule changes.</p>
+      <ol>
+        <li><b>Assigned:</b> as soon as Max assigns the job, the technician is texted the customer, address, date and time, services and notes. They reply OK.</li>
+        <li><b>24 hours before:</b> a reminder text with the job info.</li>
+        <li><b>1 hour before:</b> a reminder text. The technician texts back <b>"on my way"</b> and their ETA when they leave.</li>
+        <li><b>15 minutes later, no reply:</b> Alli texts again, asking if they are in transit to the job and what their ETA is.</li>
+        <li><b>Customer update:</b> with an ETA, Alli texts the customer the technician's ETA. If the technician is running late, the text says sorry for the inconvenience.</li>
+        <li><b>15 more minutes, still no reply:</b> Alli texts Max that there is no communication from the technician and the job status is unknown.</li>
+        <li><b>Problem or damage:</b> any text about damage, an access problem or not making the job goes to Max immediately.</li>
+      </ol>
+      <div class="callout"><b>Technicians, use these words:</b> "on my way 20 min", "running late 15 min", "arrived", or describe any problem. Alli reads them and updates the customer and the pipeline.</div>
+      <h4>Technician Status pipeline stages</h4>
+      <ol>
+        <li>Assigned, waiting to confirm</li>
+        <li>24h reminder sent</li>
+        <li>1h reminder sent, awaiting "on my way"</li>
+        <li>On my way</li>
+        <li>Running late, customer updated</li>
+        <li>No reply, follow-up sent</li>
+        <li>No contact, Max notified</li>
+        <li>Arrived / in progress</li>
+        <li>Issue, Max handling</li>
+        <li>Completed (form submitted)</li>
+      </ol>
+      <h4>What is tracked for each job</h4>
+      <ul>
+        <li>Customer, address, appointment date and time, and the technician or technicians</li>
+        <li>When the technician was assigned, and when each reminder and follow-up text went out</li>
+        <li>Whether and when the technician replied, and what they said</li>
+        <li>On my way time, ETA, and how many minutes late, if any</li>
+        <li>Whether the customer was sent the ETA update</li>
+        <li>Escalation to Max when there is no contact</li>
+        <li>Arrival, any issue or damage reported, and the completion form</li>
+      </ul>
+      <p>Alli keeps each job's stage and a note on the customer's contact up to date from the technician's texts. Large commercial customers such as the Apple stores are never auto-texted: Alli tells Max the ETA and Max handles them.</p>
+    </div>
+  </details>
+
   <details class="sec" id="s5" data-grp="The job, step by step" data-title="5. Job completion form" data-n="5">
     <summary><span class="n">5</span>Job completion form<span class="who">Technician, same day</span></summary>
     <div class="body">
