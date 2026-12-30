@@ -22,5 +22,16 @@
       "destination": "https://g.page/r/CfIi4Ad4mO1FEBM/review",
       "permanent": false
     }
+  ],
+  "headers": [
+    {
+      "source": "/docs/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
   ]
 }
